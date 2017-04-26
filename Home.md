@@ -1,5 +1,5 @@
 # Welcome to the laravel-pioneer-cms wiki!
----------------------------------------------------
+
 This step by step guide will show you how to use laravel-pioneer-cms.
 
 ## Features of laravel-pioneer-cms
