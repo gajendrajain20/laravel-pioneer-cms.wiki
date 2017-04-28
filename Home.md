@@ -45,3 +45,8 @@ These are the basic features of laravel-pioneer-cms divided in Admin Panel & Fon
     5)  Ask queries from the admin.
     6)  Share content on different social media sites( Facebook, Twitter, Pinterest, Google+).
     7)  Customizable Footer from back-end.
+    
+    
+## Upcoming features list :-
+    1) Login functionality for front end users.
+    2) Angular js template for front end.
