@@ -49,8 +49,8 @@ These are the basic features of laravel-pioneer-cms divided in Admin Panel & Fon
 ### Some extra features :-
     1) API module present for aiding in easy building of API.
     2) Swagger docs implemented for easy documentation of API.
+    3) Login & Registeration functionality for front-end users.
     
     
 ## Upcoming features list :-
-    1) Login functionality for front end users.
-    2) Angular js template for front end.
+    1) Angular js template for front end.
